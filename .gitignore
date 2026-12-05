@@ -1,1 +1,4 @@
-/youtube_fetch.py
+.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml

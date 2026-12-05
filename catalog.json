@@ -1,0 +1,12 @@
+[
+  {"title":"The Python Tutorial","url":"https://docs.python.org/3/tutorial/","topics":"python programming basics beginner loops functions data structures"},
+  {"title":"NumPy quickstart","url":"https://numpy.org/doc/stable/user/quickstart.html","topics":"python numpy arrays linear algebra vectorization matrix"},
+  {"title":"Getting started with pandas","url":"https://pandas.pydata.org/docs/getting_started/index.html","topics":"python pandas data science csv dataframe data analysis"},
+  {"title":"Google Machine Learning Crash Course","url":"https://developers.google.com/machine-learning/crash-course","topics":"machine learning supervised regression classification neural networks"},
+  {"title":"Scikit-learn tutorial","url":"https://scikit-learn.org/stable/getting_started.html","topics":"machine learning python sklearn classification clustering preprocessing"},
+  {"title":"Hugging Face LLM Course","url":"https://huggingface.co/learn/llm-course/chapter1/1","topics":"nlp natural language processing transformers tokenization embeddings deep learning"},
+  {"title":"MDN Learn Web Development","url":"https://developer.mozilla.org/en-US/docs/Learn_web_development","topics":"javascript html css beginner web frontend accessibility"},
+  {"title":"Pro Git book","url":"https://git-scm.com/book/en/v2","topics":"git version control commits branching github collaboration"},
+  {"title":"PostgreSQL tutorial","url":"https://www.postgresql.org/docs/current/tutorial.html","topics":"sql database relational queries joins postgresql"},
+  {"title":"PyTorch tutorials","url":"https://pytorch.org/tutorials/","topics":"python deep learning neural networks tensors convolution pytorch"}
+]
