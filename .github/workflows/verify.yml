@@ -18,7 +18,7 @@ jobs:
       - name: Probe the application container
         run: |
           docker run -d --name recommender-ci -p 127.0.0.1:18501:8501 learning-recommender:ci
-          if ! curl --fail --retry 15 --retry-connrefused --retry-delay 2 http://127.0.0.1:18501/_stcore/health; then
+          if ! curl --fail --retry 20 --retry-all-errors --retry-delay 2 --max-time 4 http://127.0.0.1:18501/_stcore/health; then
             docker logs recommender-ci
             exit 1
           fi
