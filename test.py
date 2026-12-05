@@ -51,5 +51,14 @@ class RecommenderTests(unittest.TestCase):
         self.assertEqual(open_url.call_args.kwargs["timeout"], 8)
 
 
+    @patch("youtube_fetch.urlopen")
+    def test_rejects_invalid_and_oversized_youtube_responses(self, open_url):
+        for payload in (b'{"items":null}', b' ' * (512 * 1024 + 1)):
+            with self.subTest(length=len(payload)):
+                open_url.return_value = io.BytesIO(payload)
+                with self.assertRaises(ValueError):
+                    search_youtube("Python", "test-key")
+
+
 if __name__ == "__main__":
     unittest.main()

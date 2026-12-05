@@ -46,3 +46,9 @@ HTTPS and forward WebSocket connections to the container. Supply an optional
 `YOUTUBE_API_KEY` through the host's secret settings. Successful YouTube
 queries are cached for ten minutes per process. The curated catalog also works
 when the key is absent or YouTube is unavailable.
+
+The verification workflow runs the test suite, builds the container, and
+checks the service health endpoint. To check the optional live integration,
+provide a YouTube API key in the host's environment and submit a supported
+topic such as Python lists. Verify that the video results appear alongside
+the curated links.
